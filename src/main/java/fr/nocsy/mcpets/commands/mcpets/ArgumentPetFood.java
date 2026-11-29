@@ -68,7 +68,7 @@ public class ArgumentPetFood extends AArgument {
                 try {
                     amount = Integer.parseInt(args[3]);
                 } catch (NumberFormatException ex) {
-                    fr.nocsy.mcpets.utils.Chat.send(sender, "§c개수가 올바르지 않아요.");
+                    fr.nocsy.mcpets.utils.Chat.send(sender, "§c개수가 올바르지 않습니다.");
                     return;
                 }
             }
@@ -79,7 +79,7 @@ public class ArgumentPetFood extends AArgument {
         }
 
         if (amount < 1) {
-            fr.nocsy.mcpets.utils.Chat.send(sender, "§c개수는 1 이상이어야 해요.");
+            fr.nocsy.mcpets.utils.Chat.send(sender, "§c개수는 1 이상이어야 합니다.");
             return;
         }
 

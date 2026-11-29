@@ -28,14 +28,14 @@ public enum EditorState {
     DEFAULT("제목 없음"),
 
     // First menu
-    GLOBAL_EDITOR("무엇을 편집할까요?"),
+    GLOBAL_EDITOR("무엇을 편집하시겠습니까?"),
 
     // Second dive menu
-    CONFIG_EDITOR("편집할 설정을 고르세요"),
-    PET_EDITOR("편집할 펫을 고르세요"),
-    CATEGORY_EDITOR("편집할 카테고리를 고르세요"),
-    ITEM_EDITOR("편집할 아이템을 고르세요"),
-    PETFOOD_EDITOR("편집할 펫 먹이를 고르세요"),
+    CONFIG_EDITOR("편집할 설정을 고르십시오"),
+    PET_EDITOR("편집할 펫을 고르십시오"),
+    CATEGORY_EDITOR("편집할 카테고리를 고르십시오"),
+    ITEM_EDITOR("편집할 아이템을 고르십시오"),
+    PETFOOD_EDITOR("편집할 펫 먹이를 고르십시오"),
 
     // Pet editor menu
     PET_EDITOR_EDIT("펫 편집"),

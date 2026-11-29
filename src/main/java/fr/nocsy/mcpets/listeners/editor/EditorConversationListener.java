@@ -60,17 +60,17 @@ public class EditorConversationListener implements Listener {
         // If the output type isn't respected, ask for another one.
         if (!conversation.entryMatch(entry)) {
             if (conversation.getEditorItem().getType().equals(EditorExpectationType.MYTHICMOB)) {
-                fr.nocsy.mcpets.utils.Chat.send(p, "§cMythicMob §e" + entry + "§c 이(가) 없어요. MythicMobs 몹 파일에서 올바른 ID를 확인해 주세요.");
+                fr.nocsy.mcpets.utils.Chat.send(p, "§cMythicMob §e" + entry + "§c 이(가) 없습니다. MythicMobs 몹 파일에서 올바른 ID를 확인해 주십시오.");
             }
             else if (conversation.getEditorItem().getType().equals(EditorExpectationType.SKILL)) {
-                fr.nocsy.mcpets.utils.Chat.send(p, "§c스킬 §e" + entry + "§c 이(가) 없어요. MythicMobs 스킬 파일에서 올바른 ID를 확인해 주세요.");
+                fr.nocsy.mcpets.utils.Chat.send(p, "§c스킬 §e" + entry + "§c 이(가) 없습니다. MythicMobs 스킬 파일에서 올바른 ID를 확인해 주십시오.");
             }
             else if (conversation.getEditorItem().getType().equals(EditorExpectationType.PET_CREATE)) {
-                fr.nocsy.mcpets.utils.Chat.send(p, "§c펫 §e" + entry + "§c 은(는) 이미 있어요. 다른 ID를 써 주세요.");
+                fr.nocsy.mcpets.utils.Chat.send(p, "§c펫 §e" + entry + "§c 은(는) 이미 있습니다. 다른 ID를 써 주십시오.");
             }
             else {
                 fr.nocsy.mcpets.utils.Chat.send(p, "§c이 항목에 넣을 값의 형식: §6" + conversation.getEditorItem().getType().getName().replace("_", " "));
-                fr.nocsy.mcpets.utils.Chat.send(p, "§c알맞은 형식으로 다시 입력해 주세요.");
+                fr.nocsy.mcpets.utils.Chat.send(p, "§c알맞은 형식으로 다시 입력해 주십시오.");
                 if (conversation.getEditorItem().getType().equals(EditorExpectationType.ITEM_ID_OR_MATERIAL)) {
                     fr.nocsy.mcpets.utils.Chat.send(p, "§b사용할 수 있는 아이템 ID:");
                     fr.nocsy.mcpets.utils.Chat.send(p, "§7" + ItemsListConfig.getInstance().getItems().keySet());

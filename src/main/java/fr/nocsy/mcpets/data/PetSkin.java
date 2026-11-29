@@ -175,7 +175,7 @@ public class PetSkin {
         ItemMeta meta = icon.getItemMeta();
         meta.setDisplayName("§6스킨 §7: " + mythicMobId);
         ArrayList<String> lore = new ArrayList<>();
-        lore.add("§7클릭하면 이 스킨을 적용해요");
+        lore.add("§7클릭하면 이 스킨을 적용합니다");
         meta.setLore(lore);
         icon.setItemMeta(meta);
         prepareIcon();

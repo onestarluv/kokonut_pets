@@ -389,7 +389,7 @@ public enum EditorItems {
 
         if (resetable) {
             newLores.add(" ");
-            newLores.add("§cSHIFT + 클릭§7하면 값을 §c초기화§7해요.");
+            newLores.add("§cSHIFT + 클릭§7하면 값을 §c초기화§7합니다.");
         }
 
         meta.setLore(newLores);
@@ -447,7 +447,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7클릭하면 " + where + " 화면으로 돌아가요.");
+        lores.add("§7클릭하면 " + where + " 화면으로 돌아갑니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -464,7 +464,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7클릭하면 설정 항목을 편집해요.");
+        lores.add("§7클릭하면 설정 항목을 편집합니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -478,7 +478,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7클릭하면 펫을 편집하거나 만들어요.");
+        lores.add("§7클릭하면 펫을 편집하거나 만듭니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -492,7 +492,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7클릭하면 카테고리를 편집하거나 만들어요.");
+        lores.add("§7클릭하면 카테고리를 편집하거나 만듭니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -506,7 +506,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7클릭하면 아이템을 편집하거나 추가해요.");
+        lores.add("§7클릭하면 아이템을 편집하거나 추가합니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -520,7 +520,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7클릭하면 펫 먹이를 편집하거나 추가해요.");
+        lores.add("§7클릭하면 펫 먹이를 편집하거나 추가합니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -537,7 +537,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7클릭하면 플러그인 메시지 접두사를 편집해요.");
+        lores.add("§7클릭하면 플러그인 메시지 접두사를 편집합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -554,7 +554,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7이름을 정하지 않은 펫에게");
-        lores.add("§7붙는 이름이에요.");
+        lores.add("§7붙는 이름입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -571,7 +571,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7MythicMobs에 정한 이름을");
-        lores.add("§7기본 이름으로 보여 줄지 정해요.");
+        lores.add("§7기본 이름으로 보여 줄지 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -588,7 +588,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7이름을 비워 두었을 때 펫 이름 변경이");
-        lores.add("§7기본 이름을 덮어쓸지 정해요.");
+        lores.add("§7기본 이름을 덮어쓸지 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -604,7 +604,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7펫을 우클릭하면 메뉴를 열지 정해요.");
+        lores.add("§7펫을 우클릭하면 메뉴를 열지 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -620,7 +620,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7펫을 좌클릭하면 메뉴를 열지 정해요.");
+        lores.add("§7펫을 좌클릭하면 메뉴를 열지 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -637,7 +637,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7펫과 상호작용해 메뉴를 열 때");
-        lores.add("§7웅크리기가 필요한지 정해요.");
+        lores.add("§7웅크리기가 필요한지 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -653,7 +653,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7모든 펫에 이름을 붙일 수 있는지 정해요.");
+        lores.add("§7모든 펫에 이름을 붙일 수 있는지 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -671,7 +671,7 @@ public enum EditorItems {
         lores.add(" ");
         lores.add("§7기능이 켜져 있고 펫에 설정돼 있을 때");
         lores.add("§7모든 펫을 기본으로 탈 수 있게");
-        lores.add("§7할지 정해요.");
+        lores.add("§7할지 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -688,7 +688,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7주인과 이 거리보다 멀어지면");
-        lores.add("§7펫이 주인 곁으로 순간이동해요.");
+        lores.add("§7펫이 주인 곁으로 순간이동합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -705,7 +705,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7펫 이름에 쓸 수 있는");
-        lores.add("§7최대 글자 수예요.");
+        lores.add("§7최대 글자 수입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -721,8 +721,8 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7소환 메뉴 칸 수를 정해요.");
-        lores.add("§7-1이면 펫 수에 맞춰 자동으로 정해요.");
+        lores.add("§7소환 메뉴 칸 수를 정합니다.");
+        lores.add("§7-1이면 펫 수에 맞춰 자동으로 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -739,7 +739,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7카테고리 메뉴 바깥을 클릭하면");
-        lores.add("§7카테고리 선택으로 돌아갈지 정해요.");
+        lores.add("§7카테고리 선택으로 돌아갈지 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -756,7 +756,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7상호작용 메뉴에 \"메뉴로 돌아가기\"");
-        lores.add("§7아이콘을 보여 줄지 정해요.");
+        lores.add("§7아이콘을 보여 줄지 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -773,7 +773,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7탄 상태에서 피해를 입으면");
-        lores.add("§7펫에서 내릴지 정해요.");
+        lores.add("§7펫에서 내릴지 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -790,7 +790,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7쓰러진 펫이 부활할 때 회복하는");
-        lores.add("§7체력 비율이에요 (성장형 펫).");
+        lores.add("§7체력 비율입니다 (성장형 펫).");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -807,7 +807,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7데이터베이스를 주기적으로 저장하는");
-        lores.add("§7간격이에요.");
+        lores.add("§7간격입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -824,7 +824,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7쓰러진 펫이 다시 살아나기까지의");
-        lores.add("§7기본 대기 시간이에요 (성장형 펫).");
+        lores.add("§7기본 대기 시간입니다 (성장형 펫).");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -841,7 +841,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7대기 시간 동안 다른 펫도 전부");
-        lores.add("§7소환할 수 없게 할지 정해요.");
+        lores.add("§7소환할 수 없게 할지 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -858,7 +858,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7펫이 쓰러지면 대기 시간이 끝난 뒤");
-        lores.add("§7자동으로 주인 곁에 다시 소환할지 정해요.");
+        lores.add("§7자동으로 주인 곁에 다시 소환할지 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -875,7 +875,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7명령 막대로 펫을 클릭할 때");
-        lores.add("§7펫 가방을 열 수 있는지 정해요.");
+        lores.add("§7펫 가방을 열 수 있는지 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -902,7 +902,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = (ArrayList<String>) og_lores;
         lores.add(" ");
-        lores.add("§e클릭하면 이 펫을 편집해요.");
+        lores.add("§e클릭하면 이 펫을 편집합니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -930,7 +930,7 @@ public enum EditorItems {
         final ArrayList<String> lores = (ArrayList<String>) og_lores;
         lores.add(" ");
         lores.add("§e아이템을 들고 이 아이콘을 클릭하면");
-        lores.add("§e펫 아이콘을 바꿔요.");
+        lores.add("§e펫 아이콘을 바꿉니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -957,7 +957,7 @@ public enum EditorItems {
         final ArrayList<String> lores = (ArrayList<String>) og_lores;
         lores.add(" ");
         lores.add("§e아이템을 들고 이 아이콘을 클릭하면");
-        lores.add("§e명령 막대 아이템을 바꿔요.");
+        lores.add("§e명령 막대 아이템을 바꿉니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -989,7 +989,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7클릭하면 새 " + what + "을(를) 만들어요.");
+        lores.add("§7클릭하면 새 " + what + "을(를) 만듭니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -1003,9 +1003,9 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§cSHIFT§7 + 클릭하면 " + what + "을(를) 삭제해요.");
+        lores.add("§cSHIFT§7 + 클릭하면 " + what + "을(를) 삭제합니다.");
         lores.add(" ");
-        lores.add("§c§l주의: 되돌릴 수 없어요.");
+        lores.add("§c§l주의: 되돌릴 수 없습니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -1019,7 +1019,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7펫으로 쓸 MythicMob을 정해요.");
+        lores.add("§7펫으로 쓸 MythicMob을 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1036,7 +1036,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7이 펫을 쓸 수 있게 해 주는");
-        lores.add("§7권한을 정해요.");
+        lores.add("§7권한을 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1052,9 +1052,9 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7펫을 탈 수 있는지 정해요.");
+        lores.add("§7펫을 탈 수 있는지 정합니다.");
         lores.add("§7Blockbench 모델에 \"mount\" 본이");
-        lores.add("§7있어야 해요.");
+        lores.add("§7있어야 합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1070,8 +1070,8 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7펫을 탈 때의 이동 방식을 정해요.");
-        lores.add("§7탈 수 있는 펫에만 적용돼요.");
+        lores.add("§7펫을 탈 때의 이동 방식을 정합니다.");
+        lores.add("§7탈 수 있는 펫에만 적용됩니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1088,7 +1088,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7플레이어가 펫에서 내리면");
-        lores.add("§7펫을 회수할지 정해요.");
+        lores.add("§7펫을 회수할지 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1105,7 +1105,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7펫을 소환하면 플레이어가");
-        lores.add("§7자동으로 올라탈지 정해요.");
+        lores.add("§7자동으로 올라탈지 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1122,7 +1122,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7탑승이 켜져 있을 때 펫에 올라탈 수");
-        lores.add("§7있게 해 주는 권한을 정해요.");
+        lores.add("§7있게 해 주는 권한을 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1138,7 +1138,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7펫이 사라질 때 쓸 스킬을 정해요 (선택).");
+        lores.add("§7펫이 사라질 때 쓸 스킬을 정합니다 (선택).");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1155,7 +1155,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7주인과 이 거리보다 멀어지면");
-        lores.add("§7펫이 주인에게 돌아와요.");
+        lores.add("§7펫이 주인에게 돌아옵니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1172,7 +1172,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7펫이 소환될 수 있는");
-        lores.add("§7반경이에요.");
+        lores.add("§7반경입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1189,7 +1189,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7주인에게 충분히 가까워졌을 때");
-        lores.add("§7펫이 멈춰 서는 거리예요.");
+        lores.add("§7펫이 멈춰 서는 거리입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1205,7 +1205,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7펫 가방의 칸 수를 정해요.");
+        lores.add("§7펫 가방의 칸 수를 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1222,7 +1222,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7플레이어가 펫을 길들이는");
-        lores.add("§7동안 쓸 스킬을 정해요.");
+        lores.add("§7동안 쓸 스킬을 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1239,7 +1239,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7플레이어가 펫을 길들이는");
-        lores.add("§7길들이기를 마쳤을 때 쓸 스킬이에요.");
+        lores.add("§7길들이기를 마쳤을 때 쓸 스킬입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1255,10 +1255,10 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7펫을 나타내는 아이콘을 정해요.");
+        lores.add("§7펫을 나타내는 아이콘을 정합니다.");
         lores.add(" ");
         lores.add("§7인벤토리의 아이템을 들고 클릭하면");
-        lores.add("§7지금 아이템을 바꿔요.");
+        lores.add("§7지금 아이템을 바꿉니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -1273,7 +1273,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7명령 막대로 내릴 수 있는");
-        lores.add("§7명령 목록을 정해요.");
+        lores.add("§7명령 목록을 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1289,10 +1289,10 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7명령 막대 아이템을 정해요.");
+        lores.add("§7명령 막대 아이템을 정합니다.");
         lores.add(" ");
         lores.add("§7인벤토리의 아이템을 들고 클릭하면");
-        lores.add("§7지금 아이템을 바꿔요.");
+        lores.add("§7지금 아이템을 바꿉니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -1307,7 +1307,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7상호작용 메뉴에서 명령 막대를");
-        lores.add("§7바로 받을 수 있는지 정해요.");
+        lores.add("§7바로 받을 수 있는지 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1323,7 +1323,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7이 펫의 스킨을 추가하거나 삭제해요.");
+        lores.add("§7이 펫의 스킨을 추가하거나 삭제합니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -1337,7 +1337,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7성장형 펫 기능을 추가하거나 편집해요.");
+        lores.add("§7성장형 펫 기능을 추가하거나 편집합니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -1359,7 +1359,7 @@ public enum EditorItems {
         lores.add(" ");
         lores.add("§7필요 경험치: §a" + level.getExpThreshold());
         lores.add(" ");
-        lores.add("§e클릭하면 이 레벨을 편집해요.");
+        lores.add("§e클릭하면 이 레벨을 편집합니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -1378,7 +1378,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7레벨에 보여 줄 이름을 정해요.");
+        lores.add("§7레벨에 보여 줄 이름을 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1395,8 +1395,8 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7펫이 이 레벨이 되는 데");
-        lores.add("§7필요한 최소 경험치예요.");
-        lores.add("§c첫 레벨은 0 XP에서 시작해야 해요.");
+        lores.add("§7필요한 최소 경험치입니다.");
+        lores.add("§c첫 레벨은 0 XP에서 시작해야 합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1412,7 +1412,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7펫의 최대 체력을 정해요.");
+        lores.add("§7펫의 최대 체력을 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1429,7 +1429,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7시간에 따라 회복하는");
-        lores.add("§7체력이에요. §c(체력/초)");
+        lores.add("§7체력입니다. §c(체력/초)");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1446,7 +1446,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7받는 피해를 이 값으로");
-        lores.add("§7나눠요.");
+        lores.add("§7나눕니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1463,9 +1463,9 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7펫이 주는 피해에");
-        lores.add("§7곱하는 값이에요.");
-        lores.add("§c자동으로 적용되지 않아요. MythicMobs에서");
-        lores.add("§c플레이스홀더로 써야 해요.");
+        lores.add("§7곱하는 값입니다.");
+        lores.add("§c자동으로 적용되지 않습니다. MythicMobs에서");
+        lores.add("§c플레이스홀더로 써야 합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1482,9 +1482,9 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7펫 스킬 위력에");
-        lores.add("§7곱하는 값이에요.");
-        lores.add("§c자동으로 적용되지 않아요. MythicMobs에서");
-        lores.add("§c플레이스홀더로 써야 해요.");
+        lores.add("§7곱하는 값입니다.");
+        lores.add("§c자동으로 적용되지 않습니다. MythicMobs에서");
+        lores.add("§c플레이스홀더로 써야 합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1501,7 +1501,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7펫을 다시 소환할 수 있기까지의");
-        lores.add("§7시간이에요 (쓰러진 뒤).");
+        lores.add("§7시간입니다 (쓰러진 뒤).");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1518,7 +1518,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7펫을 다시 소환할 수 있기까지의");
-        lores.add("§7시간이에요 (회수한 뒤).");
+        lores.add("§7시간입니다 (회수한 뒤).");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1535,7 +1535,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7이 레벨에서 펫 가방에");
-        lores.add("§7추가로 열리는 칸 수예요.");
+        lores.add("§7추가로 열리는 칸 수입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1552,7 +1552,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7펫이 성장했을 때");
-        lores.add("§7보여 줄 문구예요.");
+        lores.add("§7보여 줄 문구입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1568,7 +1568,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7알림을 보여 줄 방식을 정해요.");
+        lores.add("§7알림을 보여 줄 방식을 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1585,7 +1585,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7펫이 성장했을 때");
-        lores.add("§7보여 줄 문구예요.");
+        lores.add("§7보여 줄 문구입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1601,7 +1601,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7진화하면 바뀔 펫의 ID예요.");
+        lores.add("§7진화하면 바뀔 펫의 ID입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1618,7 +1618,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7진화가 일어나기 전 기다리는");
-        lores.add("§7시간이에요 (스킬 길이 등, 틱 단위).");
+        lores.add("§7시간입니다 (스킬 길이 등, 틱 단위).");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1635,7 +1635,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7진화할 때 이전 펫 권한을");
-        lores.add("§7없앨지 정해요 (켜 두기를 권장해요).");
+        lores.add("§7없앨지 정합니다 (켜 두기를 권장합니다).");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1661,7 +1661,7 @@ public enum EditorItems {
         meta.setDisplayName("§6스킨: §e" + skin.getMythicMobId());
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§e클릭하면 이 스킨을 편집해요.");
+        lores.add("§e클릭하면 이 스킨을 편집합니다.");
 
         meta.setLore(lores);
 
@@ -1689,7 +1689,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§e아이템을 들고 클릭하면");
-        lores.add("§e스킨 아이콘을 바꿔요.");
+        lores.add("§e스킨 아이콘을 바꿉니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -1708,7 +1708,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7스킨으로 바꿔 쓸 MythicMob을 정해요.");
+        lores.add("§7스킨으로 바꿔 쓸 MythicMob을 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1725,7 +1725,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7이 스킨을 쓸 수 있게");
-        lores.add("§7해 주는 권한이에요.");
+        lores.add("§7해 주는 권한입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1749,7 +1749,7 @@ public enum EditorItems {
         meta.setDisplayName("§6카테고리: §e" + category.getIconName());
         final ArrayList<String> lores = new ArrayList<>();
 
-        lores.add("§e클릭하면 이 카테고리를 편집해요.");
+        lores.add("§e클릭하면 이 카테고리를 편집합니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -1795,7 +1795,7 @@ public enum EditorItems {
         lores.add(" ");
 
         lores.add("§e아이템을 들고 클릭하면");
-        lores.add("§e카테고리 아이콘을 바꿔요.");
+        lores.add("§e카테고리 아이콘을 바꿉니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -1814,7 +1814,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7클릭하면 카테고리 ID를 편집해요.");
+        lores.add("§7클릭하면 카테고리 ID를 편집합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1831,7 +1831,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7(선택) 모든 펫을 기본으로");
-        lores.add("§7이 카테고리에 넣을지 정해요.");
+        lores.add("§7이 카테고리에 넣을지 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1849,7 +1849,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§a(선택)§7 지정한 카테고리의 펫을");
-        lores.add("§7모두 빼요.");
+        lores.add("§7모두 뺍니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1865,7 +1865,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7카테고리에 펫을 넣어요.");
+        lores.add("§7카테고리에 펫을 넣습니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -1879,7 +1879,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7카테고리에서 펫을 빼요.");
+        lores.add("§7카테고리에서 펫을 뺍니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -1894,7 +1894,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7카테고리 메뉴 창에");
-        lores.add("§7보일 제목이에요.");
+        lores.add("§7보일 제목입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1911,7 +1911,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7메뉴에서 카테고리 아이콘에");
-        lores.add("§7보일 이름이에요.");
+        lores.add("§7보일 이름입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -1936,7 +1936,7 @@ public enum EditorItems {
         lores.add(" ");
         lores.add("§aID: §b" + itemId);
         lores.add(" ");
-        lores.add("§e클릭하면 이 아이템을 편집해요.");
+        lores.add("§e클릭하면 이 아이템을 편집합니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -1963,7 +1963,7 @@ public enum EditorItems {
         }
 
         lores.add(" ");
-        lores.add("§e아이템을 들고 클릭하면 바꿔요.");
+        lores.add("§e아이템을 들고 클릭하면 바꿉니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -1982,7 +1982,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7아이템 ID를 편집해요.");
+        lores.add("§7아이템 ID를 편집합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -2007,7 +2007,7 @@ public enum EditorItems {
         lores.add(" ");
         lores.add("§aID: §b" + petFood.getId());
         lores.add(" ");
-        lores.add("§e클릭하면 이 펫 먹이를 편집해요.");
+        lores.add("§e클릭하면 이 펫 먹이를 편집합니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -2034,7 +2034,7 @@ public enum EditorItems {
         }
 
         lores.add(" ");
-        lores.add("§e아이템을 들고 클릭하면 바꿔요.");
+        lores.add("§e아이템을 들고 클릭하면 바꿉니다.");
 
         meta.setLore(lores);
         it.setItemMeta(meta);
@@ -2053,7 +2053,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7펫 먹이 ID를 편집해요.");
+        lores.add("§7펫 먹이 ID를 편집합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -2072,9 +2072,9 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7먹이로 쓸 아이템을 정해요.");
+        lores.add("§7먹이로 쓸 아이템을 정합니다.");
         lores.add("§7등록한 §a펫 아이템§7이나");
-        lores.add("§7아무 §bMATERIAL§7이나 쓸 수 있어요.");
+        lores.add("§7아무 §bMATERIAL§7이나 쓸 수 있습니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -2092,7 +2092,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7펫 먹이의 종류를 정해요.");
+        lores.add("§7펫 먹이의 종류를 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -2108,7 +2108,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7펫 먹이의 효과 크기예요.");
+        lores.add("§7펫 먹이의 효과 크기입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -2125,7 +2125,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7버프 먹이라면 효과가");
-        lores.add("§7유지되는 시간이에요 (틱 단위).");
+        lores.add("§7유지되는 시간입니다 (틱 단위).");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -2142,7 +2142,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7먹이 위력을 적용할");
-        lores.add("§7계산 방식을 정해요.");
+        lores.add("§7계산 방식을 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -2159,7 +2159,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7펫에게 먹이를 줄 때");
-        lores.add("§7실행할 명령이에요.");
+        lores.add("§7실행할 명령입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -2175,7 +2175,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7먹을 수 있는 펫을 §a추가§7해요. §a(선택)");
+        lores.add("§7먹을 수 있는 펫을 §a추가§7합니다. §a(선택)");
         lores.add(" ");
         lores.add("§7지금 먹을 수 있는 펫: §e%value%");
 
@@ -2191,7 +2191,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7먹을 수 있는 펫에서 §c빼요§7. §a(선택)");
+        lores.add("§7먹을 수 있는 펫에서 §c뺍니다§7. §a(선택)");
         lores.add(" ");
         lores.add("§7지금 먹을 수 있는 펫: §e%value%");
 
@@ -2208,7 +2208,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§a(선택)§7 펫이 먹이를 먹으면");
-        lores.add("§7일어날 진화를 정해요.");
+        lores.add("§7일어날 진화를 정합니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -2225,7 +2225,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7펫이 이 경험치를 넘으면");
-        lores.add("§7먹이를 먹을 수 있어요.");
+        lores.add("§7먹이를 먹을 수 있습니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -2242,7 +2242,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7진화 먹이라면 진화가 일어나기까지");
-        lores.add("§7기다리는 시간이에요.");
+        lores.add("§7기다리는 시간입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -2258,7 +2258,7 @@ public enum EditorItems {
 
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
-        lores.add("§7펫 먹이를 쓰는 데 필요한 권한이에요.");
+        lores.add("§7펫 먹이를 쓰는 데 필요한 권한입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 
@@ -2275,7 +2275,7 @@ public enum EditorItems {
         final ArrayList<String> lores = new ArrayList<>();
         lores.add(" ");
         lores.add("§7먹이 종류가 §aUNLOCK§7이면");
-        lores.add("§7해금할 펫이에요.");
+        lores.add("§7해금할 펫입니다.");
         lores.add(" ");
         lores.add("§7현재 값: §e%value%");
 

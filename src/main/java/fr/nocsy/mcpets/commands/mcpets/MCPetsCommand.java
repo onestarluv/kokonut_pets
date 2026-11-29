@@ -72,7 +72,7 @@ public class MCPetsCommand implements CCommand {
             for(AArgument argument : outcomes) {
                 if(argument.nameMatchesButIncomplete()) {
                     if (argument.getUsage() != null) {
-                        fr.nocsy.mcpets.utils.Chat.send(sender, "§c인자가 부족해요. 사용법: §e" + argument.getUsage());
+                        fr.nocsy.mcpets.utils.Chat.send(sender, "§c인자가 부족합니다. 사용법: §e" + argument.getUsage());
                     } else {
                         Language.USAGE.sendMessage(sender);
                     }

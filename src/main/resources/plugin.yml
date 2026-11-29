@@ -26,12 +26,12 @@ loadbefore: []
 
 commands:
   mcpets:
-    description: 펫 메뉴를 열어요. 관리자는 /펫 <리로드|소환|회수|열기|가방|아이템|먹이|신호봉|카테고리|통계초기화|편집기|디버그>
+    description: 펫 메뉴를 엽니다. 관리자는 /펫 <리로드|소환|회수|열기|가방|아이템|먹이|신호봉|카테고리|통계초기화|편집기|디버그>
     usage: /펫 [메뉴|이름]
     permission: mcpets.use
     aliases: [펫]
   mcmounts:
-    description: 탈것 메뉴를 열어요.
+    description: 탈것 메뉴를 엽니다.
     usage: /탈것 [메뉴]
     permission: mcpets.use
     aliases: [탈것]
