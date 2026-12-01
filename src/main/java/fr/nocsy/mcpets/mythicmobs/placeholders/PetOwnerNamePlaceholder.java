@@ -26,7 +26,7 @@ public class PetOwnerNamePlaceholder extends PetPlaceholder<String> implements S
             return "null";
         }
 
-        return Bukkit.getOfflinePlayer(pet.getOwner()).getName();
+        return kr.gomsv.kokonutCore.api.util.ServerNicknameUtil.displayName(Bukkit.getOfflinePlayer(pet.getOwner())); // 주인 별명
     }
 
 }

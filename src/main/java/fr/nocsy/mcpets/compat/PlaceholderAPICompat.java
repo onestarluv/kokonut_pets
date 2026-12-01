@@ -46,7 +46,7 @@ public class PlaceholderAPICompat extends PlaceholderExpansion {
             case "PET_EXP" -> stats != null
                     ? String.valueOf(Math.round(stats.getExperience()))
                     : "Exp not found: Pet is not a living pet.";
-            case "PET_OWNER_NAME" -> Bukkit.getPlayer(pet.getOwner()).getName();
+            case "PET_OWNER_NAME" -> kr.gomsv.kokonutCore.api.util.ServerNicknameUtil.displayName(Bukkit.getOfflinePlayer(pet.getOwner())); // 주인 별명
             case "PET_OWNER_UUID" -> pet.getOwner().toString();
             case "PET_POWER" -> stats != null
                     ? String.valueOf(Math.round(stats.getPower()))

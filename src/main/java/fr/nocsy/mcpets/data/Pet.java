@@ -1262,7 +1262,7 @@ public class Pet {
             if (useMM) name = activeMob.getDisplayName();
             else {
                 name = GlobalConfig.getInstance().getDefaultName()
-                        .replace("%player%", Optional.ofNullable(Bukkit.getOfflinePlayer(owner).getName()).orElse("Unknown"))
+                        .replace("%player%", kr.gomsv.kokonutCore.api.util.ServerNicknameUtil.displayName(Bukkit.getOfflinePlayer(owner))) // 주인 별명
                         .replace("%pet_id%", id)
                         .replace("%pet_name%", icon.getItemMeta().getDisplayName());
             }
@@ -1288,7 +1288,7 @@ public class Pet {
             if (isStillHere()) {
                 if (currentName == null || currentName.equalsIgnoreCase(Language.TAG_TO_REMOVE_NAME.getMessage())) {
                     Component customName = Utils.toComponent(GlobalConfig.getInstance().getDefaultName()
-                            .replace("%player%", Optional.ofNullable(Bukkit.getOfflinePlayer(owner).getName()).orElse("Unknown"))
+                            .replace("%player%", kr.gomsv.kokonutCore.api.util.ServerNicknameUtil.displayName(Bukkit.getOfflinePlayer(owner))) // 주인 별명
                             .replace("%pet_id%", id)
                             .replace("%pet_name%", icon.getItemMeta().getDisplayName()));
 
