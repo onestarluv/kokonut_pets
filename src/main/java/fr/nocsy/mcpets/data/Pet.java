@@ -34,6 +34,7 @@ import fr.nocsy.mcpets.MCPets;
 import fr.nocsy.mcpets.utils.Utils;
 import fr.nocsy.mcpets.PPermission;
 import fr.nocsy.mcpets.utils.PDCTag;
+import fr.nocsy.mcpets.utils.PetSpawnAllowance;
 import fr.nocsy.mcpets.data.sql.Databases;
 import fr.nocsy.mcpets.data.sql.PlayerData;
 import fr.nocsy.mcpets.utils.debug.Debugger;
@@ -700,7 +701,8 @@ public class Pet {
                             despawn(PetDespawnReason.SPAWN_ISSUE);
                             return BLOCKED;
                         }
-                        ent = MCPets.getMythicMobs().getAPIHelper().spawnMythicMob(mythicMobName, loc);
+                        ent = PetSpawnAllowance.spawn(loc,
+                                () -> MCPets.getMythicMobs().getAPIHelper().spawnMythicMob(mythicMobName, loc));
                     } else {
                         Location spawnLoc = loc;
                         if (bruise)
@@ -713,7 +715,9 @@ public class Pet {
                             despawn(PetDespawnReason.SPAWN_ISSUE);
                             return BLOCKED;
                         }
-                        ent = MCPets.getMythicMobs().getAPIHelper().spawnMythicMob(mythicMobName, spawnLoc);
+                        final Location petLoc = spawnLoc;
+                        ent = PetSpawnAllowance.spawn(petLoc,
+                                () -> MCPets.getMythicMobs().getAPIHelper().spawnMythicMob(mythicMobName, petLoc));
                     }
                 } catch (final NullPointerException | NoSuchElementException ex) {
                     // if there's been a problem, trigger a despawn
