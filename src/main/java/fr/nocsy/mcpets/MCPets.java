@@ -22,6 +22,7 @@ import net.luckperms.api.LuckPerms;
 import com.sk89q.worldguard.WorldGuard;
 
 import io.lumine.mythic.bukkit.MythicBukkit;
+import io.lumine.mythic.bukkit.utils.tasks.LumineExecutors;
 import io.lumine.mythic.core.skills.CustomComponentRegistry;
 
 import fr.nocsy.mcpets.data.Pet;
@@ -241,7 +242,23 @@ public class MCPets extends JavaPlugin {
         }
 
         Pet.clearPets();
+        stopMythicTasks();
         Databases.closeConnection();
+    }
+
+    /**
+     * MythicMobs 는 꺼질 때 비동기 반복 작업(orbital 등 오라)을 멈추지 않아, 꺼진 뒤에도 작업이 돌며
+     * 에러를 계속 남긴다. 이 플러그인이 MythicMobs 보다 먼저 꺼지므로 여기서 대신 멈춘다.
+     * 서버가 켜져 있는 채로 이 플러그인만 꺼질 때는 다른 몹의 스킬까지 멈추므로 하지 않는다.
+     */
+    private static void stopMythicTasks() {
+        if (!Bukkit.isStopping()) return;
+
+        try {
+            LumineExecutors.shutdown();
+        } catch (final RuntimeException | LinkageError e) {
+            getLog().log(Level.WARNING, "MythicMobs 반복 작업을 멈추지 못했습니다.", e);
+        }
     }
 
     /**
