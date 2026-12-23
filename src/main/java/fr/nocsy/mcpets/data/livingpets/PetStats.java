@@ -316,6 +316,27 @@ public class PetStats {
         return true;
     }
 
+    /**
+     * 에고버스: 경험치를 그 값으로 바꾸고 레벨도 맞춘다 (내려갈 수도 있다). 관리자 명령어용이라 알림·스킬·진화는 없다.
+     * 마지막 레벨을 넘는 값은 마지막 레벨의 기준값이 된다.
+     */
+    public void setExperience(double value) {
+        List<PetLevel> levels = pet.getPetLevels();
+        experience = Math.clamp(value, levels.getFirst().getExpThreshold(), levels.getLast().getExpThreshold());
+        PetLevel level = levels.get(LevelIndex.of(levels.stream().mapToDouble(PetLevel::getExpThreshold).toArray(), experience));
+        if (level.equals(currentLevel)) return;
+
+        currentLevel = level;
+        // 재소환 대기 중이면 남은 시간을 지우지 않는다
+        PetTimer respawning = isRespawnTimerRunning() ? respawnTimer : null;
+        PetTimer revoking = isRevokeTimerRunning() ? revokeTimer : null;
+        updateChangingData();
+        if (respawning != null) respawnTimer = respawning;
+        if (revoking != null) revokeTimer = revoking;
+        currentHealth = Math.min(currentHealth, currentLevel.getMaxHealth());
+        launchRegenerationTimer();
+    }
+
     public PetLevel getNextLevel() {
         if (currentLevel == null) return null;
 

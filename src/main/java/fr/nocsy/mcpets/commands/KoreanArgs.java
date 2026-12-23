@@ -16,6 +16,8 @@ public final class KoreanArgs {
     private static final Map<String, String> ITEM = new LinkedHashMap<>();
     /** /탈것 하위 명령어. */
     private static final Map<String, String> MOUNT = new LinkedHashMap<>();
+    /** /펫 경험치 의 두 번째 인자. */
+    private static final Map<String, String> EXPERIENCE = new LinkedHashMap<>();
 
     static {
         // 모든 플레이어
@@ -31,6 +33,8 @@ public final class KoreanArgs {
         PET.put("신호봉", "signalStick");
         PET.put("아이템", "item");
         PET.put("통계초기화", "clearStats");
+        PET.put("경험치", "experience");
+        PET.put("레벨", "level");
         PET.put("먹이", "petFood");
         PET.put("카테고리", "category");
         PET.put("디버그", "debug");
@@ -42,6 +46,9 @@ public final class KoreanArgs {
         ITEM.put("지급", "give");
         ITEM.put("목록", "list");
 
+        EXPERIENCE.put("설정", "set");
+        EXPERIENCE.put("추가", "add");
+
         MOUNT.put("메뉴", "menu");
     }
 
@@ -49,8 +56,9 @@ public final class KoreanArgs {
     public static final List<String> PET_PLAYER = List.of("메뉴", "이름");
     /** 관리자 전용 /펫 하위 명령어. */
     public static final List<String> PET_ADMIN = List.of("리로드", "편집기", "소환", "열기", "가방", "회수", "신호봉",
-            "아이템", "통계초기화", "먹이", "카테고리", "디버그");
+            "아이템", "통계초기화", "경험치", "레벨", "먹이", "카테고리", "디버그");
     public static final List<String> ITEM_ACTIONS = List.copyOf(ITEM.keySet());
+    public static final List<String> EXPERIENCE_ACTIONS = List.copyOf(EXPERIENCE.keySet());
     public static final List<String> MOUNT_ARGS = List.copyOf(MOUNT.keySet());
 
     private KoreanArgs() {
@@ -62,6 +70,7 @@ public final class KoreanArgs {
         String[] out = args.clone();
         out[0] = PET.getOrDefault(args[0], args[0]);
         if (out.length > 1 && out[0].equalsIgnoreCase("item")) out[1] = ITEM.getOrDefault(args[1], args[1]);
+        if (out.length > 1 && out[0].equalsIgnoreCase("experience")) out[1] = EXPERIENCE.getOrDefault(args[1], args[1]);
         return out;
     }
 

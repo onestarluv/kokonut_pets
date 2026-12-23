@@ -65,7 +65,7 @@ public class MCPetsCommandTabCompleter implements TabCompleter {
                         case "spawn", "signalstick":
                             completed.addAll(Pet.getObjectPets().stream().map(Pet::getId).toList());
                             break;
-                        case "open": case "inventory", "revoke":
+                        case "open": case "inventory", "revoke", "level":
                             completed.addAll(Bukkit.getOnlinePlayers().stream().map(Player::getName).toList());
                             break;
                         case "item":
@@ -75,6 +75,9 @@ public class MCPetsCommandTabCompleter implements TabCompleter {
                         case "clearstats":
                             completed.addAll(Bukkit.getOnlinePlayers().stream().map(Player::getName).toList());
                             completed.addAll(Pet.getObjectPets().stream().map(Pet::getId).toList());
+                            break;
+                        case "experience":
+                            completed.addAll(fr.nocsy.mcpets.commands.KoreanArgs.EXPERIENCE_ACTIONS);
                             break;
                         case "petfood":
                             completed.addAll(PetFoodConfig.getInstance().list().stream().map(PetFood::getId).toList());
@@ -88,10 +91,10 @@ public class MCPetsCommandTabCompleter implements TabCompleter {
 
                 else if (args.length == 3) {
                     switch (args[0].toLowerCase()) {
-                        case "spawn", "category":
+                        case "spawn", "category", "experience":
                             completed.addAll(Bukkit.getOnlinePlayers().stream().map(Player::getName).toList());
                             break;
-                        case "signalstick", "clearstats":
+                        case "signalstick", "clearstats", "level":
                             completed.addAll(Pet.getObjectPets().stream().map(Pet::getId).toList());
                             break;
                         case "inventory":
@@ -113,11 +116,25 @@ public class MCPetsCommandTabCompleter implements TabCompleter {
                         completed.add("true");
                         completed.add("false");
                     }
+                    else if (args[0].equalsIgnoreCase("experience")) {
+                        completed.addAll(Pet.getObjectPets().stream().map(Pet::getId).toList());
+                    }
+                    else if (args[0].equalsIgnoreCase("level")) {
+                        final Pet pet = Pet.getFromId(args[2]);
+                        if (pet != null && pet.getPetLevels() != null)
+                            for (int level = 1; level <= pet.getPetLevels().size(); level++) completed.add(String.valueOf(level));
+                    }
                 }
 
                 else if (args.length == 5) {
                     if (args[0].equalsIgnoreCase("spawn")) {
                         completed.add("-s");
+                    }
+                    else if (args[0].equalsIgnoreCase("experience")) {
+                        // 레벨이 시작되는 경험치
+                        final Pet pet = Pet.getFromId(args[3]);
+                        if (pet != null && pet.getPetLevels() != null)
+                            pet.getPetLevels().forEach(level -> completed.add(String.valueOf((long) level.getExpThreshold())));
                     }
                 }
             }

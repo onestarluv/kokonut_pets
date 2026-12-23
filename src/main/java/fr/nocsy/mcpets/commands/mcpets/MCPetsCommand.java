@@ -59,6 +59,8 @@ public class MCPetsCommand implements CCommand {
                     new ArgumentSignalStick(sender, args),
                     new ArgumentSpawn(sender, args),
                     new ArgumentEditor(sender, args),
+                    new ArgumentExperience(sender, args),
+                    new ArgumentLevel(sender, args),
             };
 
             for(AArgument argument : outcomes) {
