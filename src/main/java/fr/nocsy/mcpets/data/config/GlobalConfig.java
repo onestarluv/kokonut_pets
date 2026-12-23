@@ -124,7 +124,7 @@ public class GlobalConfig extends AbstractConfig {
         if (getConfig().get("Prefix") == null)
             getConfig().set("Prefix", "§8[§6펫§8] » ");
         if (getConfig().get("DefaultName") == null)
-            getConfig().set("DefaultName", "§9%player% 님의 펫");
+            getConfig().set("DefaultName", "§f%player%의 펫");
         if (getConfig().get("OverrideDefaultName") == null)
             getConfig().set("OverrideDefaultName", true);
         if (getConfig().get("EnableClickBackToMenu") == null)
