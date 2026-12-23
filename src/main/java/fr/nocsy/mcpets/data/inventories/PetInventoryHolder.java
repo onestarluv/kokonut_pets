@@ -15,6 +15,10 @@ public class PetInventoryHolder implements InventoryHolder {
     private final Inventory inventory;
     @Getter
     private final Type type;
+    /** 에고버스: 펫 가방 화면이면 그 가방 (누가 열었는지와 상관없이 주인을 안다). */
+    @Getter
+    @lombok.Setter
+    private PetInventory bag;
 
     public PetInventoryHolder(final int size, @NotNull final Type type) {
         this.inventory = Bukkit.createInventory(this, size);

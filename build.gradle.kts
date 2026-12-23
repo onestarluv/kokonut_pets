@@ -31,6 +31,10 @@ dependencies {
         providers.gradleProperty("worldEditJar").orElse("D:/egoverse/home1/plugins/FastAsyncWorldEdit-Paper-2.16.1.jar"),
     ))
 
+    testImplementation("org.junit.jupiter:junit-jupiter:5.11.4")
+    testRuntimeOnly("com.h2database:h2:2.3.232")
+    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
+
     val root = rootProject.layout.projectDirectory
     val model = root.dir("Kokonut_Model/api")
     compileOnly(files(
@@ -48,6 +52,8 @@ java {
 tasks.withType<JavaCompile>().configureEach {
     options.encoding = "UTF-8"
 }
+
+tasks.test { useJUnitPlatform() }
 
 tasks.processResources {
     val properties = mapOf("version" to project.version)

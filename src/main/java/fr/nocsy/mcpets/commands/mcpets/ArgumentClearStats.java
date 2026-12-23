@@ -22,6 +22,13 @@ public class ArgumentClearStats extends AArgument {
         return sender.hasPermission(PPermission.ADMIN.getPermission());
     }
 
+    /** 에고버스: 이 서버가 데이터를 쥔 플레이어만 바꿀 수 있다 (아니면 빈 데이터로 덮거나 다른 서버의 저장에 묻힌다). */
+    private boolean notWritable(OfflinePlayer player) {
+        if (fr.nocsy.mcpets.data.sql.Databases.isWritable(player.getUniqueId())) return false;
+        kr.gomsv.kokonutCore.api.util.MessageUtil.send(sender, "이 서버에 접속 중인 플레이어의 통계만 초기화할 수 있습니다.");
+        return true;
+    }
+
     @Override
     public void commandEffect() {
         if (args.length == 2) {
@@ -29,6 +36,7 @@ public class ArgumentClearStats extends AArgument {
             String playerName = args[1];
             OfflinePlayer player = Bukkit.getOfflinePlayer(playerName);
             if (player != null || !player.hasPlayedBefore()) {
+                if (notWritable(player)) return;
                 PlayerData pd = PlayerData.get(player.getUniqueId());
 
                 PetStats.remove(player.getUniqueId());
@@ -59,6 +67,7 @@ public class ArgumentClearStats extends AArgument {
                 OfflinePlayer player = Bukkit.getOfflinePlayer(playerName);
 
                 if (player != null || !player.hasPlayedBefore()) {
+                    if (notWritable(player)) return;
                     PlayerData pd = PlayerData.get(player.getUniqueId()); // Start by loading the player data
                     PetStats.remove(petId, player.getUniqueId());
                     Language.STATS_CLEARED_FOR_PET_FOR_PLAYER.sendMessageFormatted(sender, new FormatArg("%petId%", petId),

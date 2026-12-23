@@ -197,6 +197,10 @@ public class PetLevel {
     public boolean evolveTo(final UUID player, final boolean forceEvolution, final Pet petEvolution) {
         if (petEvolution == null) return false;
 
+        // 에고버스: 주인이 없거나 데이터를 불러오는 중이면 가방을 옮길 수 없으므로 진화하지 않는다
+        final Player owner = Bukkit.getPlayer(player);
+        if (owner == null || fr.nocsy.mcpets.data.sql.Databases.isLoading(player)) return false;
+
         String evId = petEvolution.getId();
         boolean canEvolve = canEvolve(player, petEvolution);
 
@@ -242,15 +246,12 @@ public class PetLevel {
                 MCPets.getLog().severe("Could not load inventory of pet " + evolutionId + " for player " + player + "\nCritical issue : could not evolve the pet.");
                 return false;
             }
-            evolutionInventory.setInventory(petInventory.getInventory());
+            // 에고버스: 같은 상자를 함께 쓰지 않고 내용을 옮긴다 (이전 펫을 계속 가지면 재접속 뒤 가방이 복사됐다)
+            petInventory.moveTo(evolutionInventory, owner);
         }
 
         // Clear the stats of the previous level since we are evolving to the next one
         PetStats.remove(pet.getId(), player);
-
-        // Fetch the owner of the pet, it has to be there to spawn the next pet right
-        final Player owner = Bukkit.getPlayer(player);
-        if (owner == null) return false;
 
         // Give the permission async and wait for LuckPerms to apply before spawning
         CompletableFuture<Void> permFuture = Utils.givePermissionAsync(player, petEvolution.getPermission());

@@ -131,6 +131,8 @@ public class PetListener implements Listener {
     public void disconnectPlayer(PlayerQuitEvent e) {
         Player p = e.getPlayer();
         UUID uuid = p.getUniqueId();
+        // 에고버스: 관리자가 이 플레이어의 가방을 보고 있으면 닫고 나서 저장한다
+        PetInventory.closeViewers(uuid);
 
         List<String> activePetIds = new ArrayList<>();
         Map<String, String> activeSkinIds = new HashMap<>();
@@ -178,6 +180,8 @@ public class PetListener implements Listener {
                 pd.save();
             }
         }
+        // 에고버스: 마지막 저장 뒤 놓아주기 (다음 서버는 이때까지 읽지 않는다)
+        Databases.closePlayer(uuid);
         // Clean up player caches from memory to prevent memory leak
         PlayerData.remove(p.getUniqueId());
         PetInventory.removePlayer(p.getUniqueId());

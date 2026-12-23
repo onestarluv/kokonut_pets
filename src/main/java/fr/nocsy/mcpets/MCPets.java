@@ -84,11 +84,19 @@ public class MCPets extends JavaPlugin {
         // Run DB initialization asynchronously to avoid freezing the main thread.
         // Tasks that depend on isDatabaseSupport() being correctly set (autosave scheduler,
         // Velocity init) must run AFTER this completes — see scheduleDbDependentTasks().
+        Databases.setReloading(true);
         Bukkit.getScheduler().runTaskAsynchronously(instance, () -> {
-            Databases.init();
-            PlayerData.initAll();
-            // Hop back to main thread for tasks that must schedule on the main scheduler
-            Bukkit.getScheduler().runTask(instance, MCPets::scheduleDbDependentTasks);
+            try {
+                Databases.init();
+                PlayerData.initAll();
+            } finally {
+                // Hop back to main thread for tasks that must schedule on the main scheduler
+                Bukkit.getScheduler().runTask(instance, () -> {
+                    Databases.setReloading(false);
+                    Databases.loadMissingPlayers();
+                    scheduleDbDependentTasks();
+                });
+            }
         });
 
         for (final EditorItems item : EditorItems.values()) {
@@ -149,6 +157,9 @@ public class MCPets extends JavaPlugin {
         // 에고버스: 레어 이상 펫 자동 줍기 (1초마다)
         fr.nocsy.mcpets.data.livingpets.PetAutoPickup.start(this);
         fr.nocsy.mcpets.data.livingpets.PickupFilters.start(this);
+        // 에고버스: 자동 수리 각인(Kokonut-Enchants)이 소환 중인 펫 가방의 재료를 쓴다. 플러그인이 꺼지면 등록도 풀린다.
+        Bukkit.getServicesManager().register(kr.gomsv.kokonutCore.api.pet.PetBagService.class,
+                new fr.nocsy.mcpets.data.inventories.PetBags(), this, org.bukkit.plugin.ServicePriority.Normal);
         EventListener.init(this);
         modeler.registerListeners(this);
 

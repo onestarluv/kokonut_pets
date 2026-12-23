@@ -37,6 +37,28 @@ Looking for help ? Join the [Discord](https://discord.com/invite/p7QTm2gUyf) !
 
 ---
 
+## 에고버스: 펫 가방 재료 사용 (`PetBagService`)
+
+`data/inventories/PetBags`가 Core `api/pet/PetBagService`를 Bukkit 서비스로 등록합니다. Kokonut-Enchants의 자동 수리 각인이 소환 중인 펫의 가방에서 아르카늄을 꺼내 쓸 때 부릅니다.
+
+- 메인 스레드에서 메모리에 있는 가방만 봅니다. 가방 화면이 열려 있으면 화면과 같은 객체에서 빼므로 바로 반영됩니다.
+- 펫을 소환하지 않았거나, 접속 직후 불러오는 중이거나, `/펫 리로드` 중이면 0개를 돌려줍니다.
+- 쓴 즉시 DB 저장을 DB 스레드에 맡깁니다.
+
+## 에고버스: 펫 데이터 저장과 서버 이동
+
+플레이어 펫 데이터(가방·레벨·이름)는 `<접두사>mcpets_player_data`의 한 줄입니다. 어느 서버가 쓰는 중인지는 `<접두사>mcpets_player_session`(uuid, token)에 적습니다(`data/sql/PlayerSessions`, 시작할 때 자동 생성).
+
+- 접속: 이전 서버가 마지막 저장을 끝내고 놓아줄 때까지 0.25초마다 확인하고 읽습니다. 이전 서버가 비정상 종료됐으면 10초 뒤 넘겨받습니다. DB 오류면 1초마다 다시 시도합니다. 그동안은 가방을 열거나 진화할 수 없고, 저장도 하지 않습니다.
+- 저장: 접속해서 끝까지 불러온 플레이어만 저장합니다. 소유 확인·삭제·추가가 한 트랜잭션이고, 다른 서버가 넘겨받은 뒤의 늦은 저장은 버립니다. 저장할 때마다 메모리의 실제 가방 내용을 담습니다.
+- 퇴장·서버 종료: 저장한 다음 놓아줍니다(`Databases.closePlayer`, `closeConnection`).
+- 가방 화면은 연 사람이 아니라 가방 주인에게 저장합니다. `/펫 가방 <플레이어> <펫ID>`와 `/펫 통계초기화 <플레이어>`는 그 서버에 접속 중인 플레이어만 대상으로 합니다.
+- 진화하면 가방 내용을 새 펫으로 옮기고 이전 펫 가방은 비웁니다. 넘치면 주인 인벤토리, 그다음 발밑입니다.
+- 등급이 내려가 가방이 줄어도 아이템이 다 들어가지 않으면 크기를 유지합니다.
+- **DB를 함께 쓰는 모든 서버의 Pets JAR를 같이 교체해야 합니다.** 옛 버전은 세션을 확인하지 않습니다.
+
+---
+
 ## Velocity Cross-Server Sync
 
 This fork adds a companion Velocity proxy plugin (`mcpets-velocity/`) that keeps a player's active pet consistent across all synced servers in your network.

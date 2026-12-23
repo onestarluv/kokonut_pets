@@ -39,6 +39,11 @@ public class MySQLDB {
     public void close() {
     }
 
+    /** Core storage.mode: file·memory (MySQL 없이 H2 사용). */
+    public boolean embedded() {
+        return database.embedded();
+    }
+
     public String tablePrefix() {
         return database.tablePrefix();
     }
@@ -70,6 +75,39 @@ public class MySQLDB {
             MCPets.getInstance().getLogger().log(Level.SEVERE, "SQL prepared query failed: " + sql, e);
         }
         return null;
+    }
+
+    /** 한 트랜잭션에서 할 일. */
+    public interface Work<T> {
+        T run(Connection connection) throws SQLException;
+    }
+
+    /** 한 트랜잭션으로 실행한다. 실패하면 되돌리고 예외를 던진다. */
+    public <T> T transaction(final Work<T> work) throws SQLException {
+        try (Connection connection = database.openConnection()) {
+            connection.setAutoCommit(false);
+            try {
+                final T result = work.run(connection);
+                connection.commit();
+                return result;
+            } catch (SQLException | RuntimeException e) {
+                try {
+                    connection.rollback();
+                } catch (SQLException rollback) {
+                    e.addSuppressed(rollback);
+                }
+                throw e;
+            } finally {
+                connection.setAutoCommit(true);
+            }
+        }
+    }
+
+    static void update(final Connection connection, final String sql, final Object... params) throws SQLException {
+        try (PreparedStatement stat = connection.prepareStatement(sql)) {
+            for (int i = 0; i < params.length; i++) stat.setObject(i + 1, params[i]);
+            stat.executeUpdate();
+        }
     }
 
     private static boolean isSelect(final String sql) {

@@ -6,7 +6,6 @@ import fr.nocsy.mcpets.data.Pet;
 import fr.nocsy.mcpets.data.config.Language;
 import fr.nocsy.mcpets.data.inventories.PetInventory;
 import org.bukkit.Bukkit;
-import org.bukkit.OfflinePlayer;
 import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
 
@@ -32,10 +31,10 @@ public class ArgumentInventory extends AArgument {
             return;
         }
 
-        OfflinePlayer playerToOpen = Bukkit.getOfflinePlayer(playerName);
-
-        if (!playerToOpen.hasPlayedBefore()) {
-            Language.PLAYER_OR_PET_DOESNT_EXIST.sendMessage(sender);
+        // 에고버스: 이 서버에 접속 중인 플레이어만. 접속하지 않은 사람의 가방은 다른 서버에서 바뀌었을 수 있고 저장할 수도 없다.
+        Player playerToOpen = Bukkit.getPlayerExact(playerName);
+        if (playerToOpen == null) {
+            kr.gomsv.kokonutCore.api.util.MessageUtil.send(sender, "이 서버에 접속 중인 플레이어의 가방만 열 수 있습니다.");
             return;
         }
 
